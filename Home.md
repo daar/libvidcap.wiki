@@ -4,7 +4,9 @@ Here you can find more information getting your back-ends working properly as we
 
 ## Back-ends
 
-* [[V4L1]]
+* Linux: [[V4L1]]
+
+[[Testing available modes]]
 
 ## Other interesting libraries and software
 * [Macam][1] : webcam support for Mac OS X
